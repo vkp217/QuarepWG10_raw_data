@@ -8,3 +8,6 @@
 
 # Never track local tool settings
 .claude/
+
+# macOS folder metadata
+.DS_Store
